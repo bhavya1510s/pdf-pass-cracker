@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-password-cracker"
+version = "1.0.0"
+description = "Multiprocessing PDF password brute force tool"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+
+authors = [
+    {name = "Bhavya Padaliya", email = "padaliyabhavya1510@gmail.com"}
+]
+
+keywords = [
+    "pdf",
+    "password",
+    "cracker",
+    "bruteforce",
+    "security"
+]
+
+dependencies = [
+    "pypdf",
+    "tqdm"
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "License :: OSI Approved :: MIT License"
+]
+
+[project.urls]
+Homepage = "https://github.com/bhavya1510s/pdf-pass-cracker.git"
+
+[project.scripts]
+pdf-cracker = "pdf_password_cracker.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
